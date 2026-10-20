@@ -1,0 +1,29 @@
+
+# LLM and agent framework
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langgraph
+
+# Web search
+langchain-tavily
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
+
+# Data validation and schemas
+pydantic
+
+# HTTP and API support (useful for future FastAPI integration)
+fastapi
+uvicorn[standard]
+
+# Logging and terminal output
+rich
