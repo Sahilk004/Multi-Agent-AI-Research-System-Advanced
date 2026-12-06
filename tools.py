@@ -7,16 +7,25 @@ from dotenv import load_dotenv
 from rich import print
 load_dotenv()
 
-tavily = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
+def tavily_results(query: str, *, limit: int = 5, read_pages: bool = False, preferred_domains: tuple[str, ...] = ()) -> list[dict]:
+    """Return provider results for both the original tool and the web worker."""
+    api_key = os.getenv("TAVILY_API_KEY")
+    if not api_key:
+        raise ValueError("Set TAVILY_API_KEY before searching the web.")
+    client = TavilyClient(api_key=api_key)
+    options = {"include_raw_content": "text", "timeout": 20, "fetch_timeout": 8} if read_pages else {}
+    if preferred_domains:
+        options.update(include_domains=list(preferred_domains), include_domains_mode="prefer")
+    return client.search(query=query, max_results=limit, **options)["results"]
 
 @tool
 def web_search(query : str) -> str:
     """Search the web for recent and reliable information on a topic . Returns Titles , URLs and snippets."""
-    results = tavily.search(query=query,max_results=5)
+    results = tavily_results(query)
 
     out = []
 
-    for r in results['results']:
+    for r in results:
         out.append(
             f"Title: {r['title']}\nURL: {r['url']}\nSnippet: {r['content'][:300]}\n"
         )

@@ -1,0 +1,13 @@
+Synthetic operations log for the extended evaluation suite.
+
+Cold storage: Room North held 3 °C and Room South held 7 °C. The allowable upper limit for both rooms was 5 °C. North stored 24 crates; South stored 18 crates. Both readings were taken at 09:00. No humidity readings were recorded.
+
+Warehouse dispatch: The team planned to ship 80 boxes on Tuesday. They shipped 68 boxes and held 12 for inspection. The truck left at 14:30. Eight of the held boxes passed inspection on Wednesday. The records do not include shipping costs.
+
+Battery trial: Both packs started fully charged. Pack A powered the load for 120 minutes; Pack B powered it for 90 minutes. Pack A weighed 3 kg and Pack B weighed 2 kg. The load was identical between tests. Neither pack's charging time was logged.
+
+Bus survey: Route 3 made 16 trips on Monday and 18 on Tuesday. Route 5 made 12 trips on Monday and 14 on Tuesday. Monday fare was 2 credits per ride on both routes. Trip durations were not recorded.
+
+Water monitoring: Tank East held 60 liters before a transfer and 45 liters afterward. Tank West held 20 liters before the transfer and 35 liters afterward. No leak was observed during the transfer. Water temperature was not measured.
+
+Support desk: On Friday, 42 tickets arrived and 36 were resolved. The six remaining tickets were carried over to Saturday. The team classified 10 Friday tickets as urgent. The shift ended at 17:00. Average response time was not calculated.

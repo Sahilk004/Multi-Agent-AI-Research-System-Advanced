@@ -27,3 +27,16 @@ uvicorn[standard]
 
 # Logging and terminal output
 rich
+
+# Web interface
+streamlit
+
+# Document retrieval
+pypdf
+python-docx
+langchain-text-splitters
+qdrant-client
+
+# Keyword retrieval
+rank-bm25
+numpy

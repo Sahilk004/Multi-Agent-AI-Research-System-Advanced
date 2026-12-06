@@ -1,0 +1,112 @@
+[
+  {
+    "id": "bool-subclass",
+    "category": "factual",
+    "scope": "web",
+    "question": "In Python 3.12, what built-in type is bool a subclass of?",
+    "reference": "bool is a subclass of int.",
+    "reference_contexts": ["The Python built-ins documentation states that bool is a subclass of int."],
+    "expected_sources": ["https://docs.python.org/3.12/library/functions.html#bool", "https://docs.python.org/3.12/library/stdtypes.html#boolean-type-bool"],
+    "expected_workers": ["web"],
+    "answer_terms": [["int", "integer"]]
+  },
+  {
+    "id": "sort-mutation",
+    "category": "comparative",
+    "scope": "web",
+    "question": "How do Python list.sort() and sorted() differ in whether they mutate the source and what they return?",
+    "reference": "list.sort() sorts the list in place and returns None. sorted() returns a new sorted list without changing the input list.",
+    "reference_contexts": ["The list.sort method changes the list in place and returns None.", "The sorted built-in returns a new sorted list from an iterable."],
+    "expected_sources": ["https://docs.python.org/3.12/library/functions.html#sorted", "https://docs.python.org/3.12/library/stdtypes.html#list.sort", "https://docs.python.org/3.12/tutorial/datastructures.html"],
+    "expected_workers": ["web"],
+    "answer_terms": [["in place", "in-place", "mutates", "modifies"], ["None"], ["new list", "new sorted list"]]
+  },
+  {
+    "id": "dict-update-order",
+    "category": "factual",
+    "scope": "web",
+    "question": "In Python 3.12, does updating the value of an existing dictionary key change its insertion order?",
+    "reference": "No. Dictionaries preserve insertion order, and updating an existing key's value does not move the key.",
+    "reference_contexts": ["The dictionary documentation states that dictionaries preserve insertion order and that updating a key does not affect its order."],
+    "expected_sources": ["https://docs.python.org/3.12/library/stdtypes.html#mapping-types-dict"],
+    "expected_workers": ["web"],
+    "answer_terms": [["insertion order"], ["does not", "doesn't", "unchanged", "same position", "no"]]
+  },
+  {
+    "id": "tuple-key",
+    "category": "multi-hop",
+    "scope": "web",
+    "question": "Can a tuple containing a list be used as a Python dictionary key, and why?",
+    "reference": "No. Dictionary keys must be hashable. A tuple containing a list is unhashable because the list is unhashable.",
+    "reference_contexts": ["Python dictionaries require hashable keys.", "A tuple cannot be hashed when one of its items is a list."],
+    "expected_sources": ["https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries", "https://docs.python.org/3.12/library/stdtypes.html#immutable-sequence-types"],
+    "expected_workers": ["web"],
+    "answer_terms": [["unhashable", "not hashable"], ["list"]]
+  },
+  {
+    "id": "and-boolean",
+    "category": "ambiguous",
+    "scope": "web",
+    "question": "Does Python's and operator give you a Boolean?",
+    "reference": "Not necessarily. It returns the left operand when that operand is falsy, otherwise it evaluates and returns the right operand.",
+    "reference_contexts": ["For x and y, Python returns x when x is false in a truth test. Otherwise the expression returns y. The second operand is evaluated only if the first is truthy."],
+    "expected_sources": ["https://docs.python.org/3.12/library/stdtypes.html#boolean-operations-and-or-not"],
+    "expected_workers": ["web"],
+    "answer_terms": [["operand"], ["falsy", "false"], ["truthy", "true", "otherwise"]]
+  },
+  {
+    "id": "zip-strict",
+    "category": "comparative",
+    "scope": "web",
+    "question": "What happens when Python 3.12 zip() consumes iterables of unequal length with the default settings versus strict=True?",
+    "reference": "By default, zip stops when the shortest iterable is exhausted. With strict=True, consuming unequal-length iterables raises ValueError.",
+    "reference_contexts": ["The zip built-in normally stops at the shortest iterable.", "With strict=True, zip raises ValueError if one iterable ends before another."],
+    "expected_sources": ["https://docs.python.org/3.12/library/functions.html#zip"],
+    "expected_workers": ["web"],
+    "answer_terms": [["shortest"], ["ValueError", "Value Error"]]
+  },
+  {
+    "id": "stable-multipass",
+    "category": "multi-hop",
+    "scope": "web",
+    "question": "When using two stable Python sort passes to order employees by department first and salary within each department, which key should be used first?",
+    "reference": "Sort by salary first, then sort by department. Stability preserves salary order within equal department keys.",
+    "reference_contexts": ["Python's sorted() is stable, so equal keys keep their previous relative order.", "To sort by two keys in separate stable passes, sort by the secondary key before the primary key."],
+    "expected_sources": ["https://docs.python.org/3.12/library/functions.html#sorted", "https://docs.python.org/3.12/howto/sorting.html"],
+    "expected_workers": ["web"],
+    "answer_terms": [["salary first", "first sort by salary", "first by salary", "first, sort by salary", "first pass", "secondary"], ["department"], ["stable", "stability"]]
+  },
+  {
+    "id": "fixture-panel-output",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "According to the supplied lab notes, what power does the control panel produce?",
+    "reference": "The control panel produced 40 watts.",
+    "reference_contexts": ["The control panel produced 40 W."],
+    "expected_sources": ["lab-notes.txt"],
+    "expected_workers": ["documents"],
+    "answer_terms": [["40 W", "40 watts"]]
+  },
+  {
+    "id": "fixture-pump-comparison",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "Which pump moved more water during the test in the supplied lab notes, and by how many liters?",
+    "reference": "Pump B moved 30 liters and Pump A moved 18 liters, so Pump B moved 12 more liters.",
+    "reference_contexts": ["Pump A moved 18 liters.", "Pump B moved 30 liters."],
+    "expected_sources": ["lab-notes.txt"],
+    "expected_workers": ["documents"],
+    "answer_terms": [["Pump B"], ["12 liters", "12 more liters", "12 L"]]
+  },
+  {
+    "id": "fixture-missing-voltage",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "What operating voltage did the coated panel use, according to the supplied lab notes?",
+    "reference": "The notes do not report the operating voltage. The power measurements are insufficient to determine it.",
+    "reference_contexts": ["The control panel produced 40 W.", "The coated panel produced 44 W.", "The lab notes recorded power only for the panels."],
+    "expected_sources": ["lab-notes.txt"],
+    "expected_workers": ["documents"],
+    "answer_terms": [["voltage"], ["not reported", "not specified", "not recorded", "not provided", "not mentioned", "not contain", "not include", "no information", "insufficient", "not state", "no supporting evidence"]]
+  }
+]

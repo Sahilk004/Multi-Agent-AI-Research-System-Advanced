@@ -1,0 +1,5 @@
+Synthetic lab notes for the evaluation dataset.
+
+The control panel produced 40 W. The coated panel produced 44 W. The lab notes recorded power only for the panels.
+
+In the water transfer test, Pump A moved 18 liters. Pump B moved 30 liters.

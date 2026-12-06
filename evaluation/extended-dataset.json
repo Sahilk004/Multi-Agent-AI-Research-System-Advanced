@@ -1,0 +1,982 @@
+[
+  {
+    "id": "enumerate-start",
+    "category": "factual",
+    "scope": "web",
+    "question": "At what number does Python enumerate() start counting by default?",
+    "reference": "The count starts at 0 by default.",
+    "reference_contexts": [
+      "The count starts at 0 by default."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#enumerate"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "0",
+        "zero"
+      ]
+    ]
+  },
+  {
+    "id": "all-empty",
+    "category": "factual",
+    "scope": "web",
+    "question": "What does Python all() return for an empty iterable?",
+    "reference": "all() returns True for an empty iterable.",
+    "reference_contexts": [
+      "all() returns True for an empty iterable."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#all"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "true"
+      ]
+    ]
+  },
+  {
+    "id": "any-empty",
+    "category": "factual",
+    "scope": "web",
+    "question": "What does Python any() return for an empty iterable?",
+    "reference": "any() returns False for an empty iterable.",
+    "reference_contexts": [
+      "any() returns False for an empty iterable."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#any"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "false"
+      ]
+    ]
+  },
+  {
+    "id": "integer-divmod",
+    "category": "multi-hop",
+    "scope": "web",
+    "question": "For integer arguments, what pair does Python divmod(9, 4) return?",
+    "reference": "It returns (2, 1), the floor quotient followed by the remainder.",
+    "reference_contexts": [
+      "It returns (2, 1), the floor quotient followed by the remainder."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#divmod"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "2"
+      ],
+      [
+        "1"
+      ],
+      [
+        "remainder"
+      ]
+    ]
+  },
+  {
+    "id": "range-stop",
+    "category": "factual",
+    "scope": "web",
+    "question": "Is the stop value included when Python evaluates range(1, 5)?",
+    "reference": "No. The range contains 1, 2, 3, and 4, excluding 5.",
+    "reference_contexts": [
+      "No. The range contains 1, 2, 3, and 4, excluding 5."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/stdtypes.html#ranges"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "4"
+      ],
+      [
+        "exclusive",
+        "excluded",
+        "excluding",
+        "not included",
+        "not include"
+      ]
+    ]
+  },
+  {
+    "id": "set-duplicates",
+    "category": "factual",
+    "scope": "web",
+    "question": "Does a Python set retain duplicate elements?",
+    "reference": "No. A set is a collection of distinct hashable objects.",
+    "reference_contexts": [
+      "No. A set is a collection of distinct hashable objects."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/stdtypes.html#set-types-set-frozenset"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "distinct",
+        "unique",
+        "no duplicates",
+        "duplicate elements are removed",
+        "does not retain"
+      ]
+    ]
+  },
+  {
+    "id": "set-delete-methods",
+    "category": "comparative",
+    "scope": "web",
+    "question": "How do set.remove() and set.discard() differ when the item is absent?",
+    "reference": "remove() raises KeyError for an absent item. discard() leaves the set unchanged without raising.",
+    "reference_contexts": [
+      "remove() raises KeyError for an absent item. discard() leaves the set unchanged without raising."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/stdtypes.html#frozenset"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "keyerror"
+      ],
+      [
+        "discard"
+      ],
+      [
+        "unchanged",
+        "nothing",
+        "no error",
+        "without raising",
+        "not raise"
+      ]
+    ]
+  },
+  {
+    "id": "dict-get-default",
+    "category": "factual",
+    "scope": "web",
+    "question": "What does dict.get() return for a missing key if no default is given?",
+    "reference": "dict.get() returns None when the key is absent and no default is provided.",
+    "reference_contexts": [
+      "dict.get() returns None when the key is absent and no default is provided."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/stdtypes.html#dict.get"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "none"
+      ]
+    ]
+  },
+  {
+    "id": "bytes-mutability",
+    "category": "comparative",
+    "scope": "web",
+    "question": "Which Python binary sequence is mutable, bytes or bytearray?",
+    "reference": "bytearray is mutable, while bytes is immutable.",
+    "reference_contexts": [
+      "bytearray is mutable, while bytes is immutable."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#bytearray"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "bytearray"
+      ],
+      [
+        "mutable"
+      ],
+      [
+        "immutable"
+      ]
+    ]
+  },
+  {
+    "id": "len-result",
+    "category": "factual",
+    "scope": "web",
+    "question": "What does Python len() report for a list?",
+    "reference": "len() returns the number of items in the list.",
+    "reference_contexts": [
+      "len() returns the number of items in the list."
+    ],
+    "expected_sources": [
+      "https://docs.python.org/3.12/library/functions.html#len"
+    ],
+    "expected_workers": [
+      "web"
+    ],
+    "answer_terms": [
+      [
+        "number of items",
+        "number of elements",
+        "length"
+      ]
+    ]
+  },
+  {
+    "id": "cold-south",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "What temperature was recorded in Room South?",
+    "reference": "Room South was recorded at 7 °C.",
+    "reference_contexts": [
+      "Room North held 3 °C and Room South held 7 °C."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "7"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "cold-limit",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "Which cold room exceeded the allowable temperature limit?",
+    "reference": "Room South exceeded the 5 °C limit with a reading of 7 °C.",
+    "reference_contexts": [
+      "Room North held 3 °C and Room South held 7 °C.",
+      "The allowable upper limit for both rooms was 5 °C."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "south"
+      ],
+      [
+        "7"
+      ],
+      [
+        "5"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "cold-crates-total",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "How many crates were in the two cold rooms combined?",
+    "reference": "The rooms held 42 crates combined, from 24 in North and 18 in South.",
+    "reference_contexts": [
+      "North stored 24 crates; South stored 18 crates."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "42"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "cold-reading-time",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "When were the cold-storage temperature readings taken?",
+    "reference": "Both readings were taken at 09:00.",
+    "reference_contexts": [
+      "Both readings were taken at 09:00."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "09:00",
+        "9:00",
+        "9 am",
+        "9 a.m."
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "cold-humidity",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "What humidity was measured in the cold rooms?",
+    "reference": "No humidity readings were recorded.",
+    "reference_contexts": [
+      "No humidity readings were recorded."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "humidity"
+      ],
+      [
+        "not recorded",
+        "no humidity",
+        "no readings",
+        "not measured"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "dispatch-planned",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many boxes did the warehouse plan to ship on Tuesday?",
+    "reference": "The team planned to ship 80 boxes.",
+    "reference_contexts": [
+      "The team planned to ship 80 boxes on Tuesday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "80"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "dispatch-shortfall",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "How many fewer boxes shipped Tuesday than planned?",
+    "reference": "12 fewer boxes shipped than planned because 68 of 80 shipped.",
+    "reference_contexts": [
+      "The team planned to ship 80 boxes on Tuesday.",
+      "They shipped 68 boxes and held 12 for inspection."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "12"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "dispatch-departure",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "When did the warehouse truck leave on Tuesday?",
+    "reference": "The truck left at 14:30.",
+    "reference_contexts": [
+      "The truck left at 14:30."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "14:30",
+        "2:30"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "dispatch-unpassed",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "How many held boxes are not recorded as passing inspection on Wednesday?",
+    "reference": "Four held boxes are not recorded as passing, since 8 of 12 passed.",
+    "reference_contexts": [
+      "They shipped 68 boxes and held 12 for inspection.",
+      "Eight of the held boxes passed inspection on Wednesday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "4",
+        "four"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "dispatch-price",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "What was the cost of the Tuesday shipment?",
+    "reference": "The records do not include shipping costs.",
+    "reference_contexts": [
+      "The records do not include shipping costs."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "cost",
+        "costs"
+      ],
+      [
+        "not include",
+        "not recorded",
+        "not provided",
+        "not specified",
+        "no cost"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "battery-duration",
+    "category": "comparative",
+    "scope": "documents",
+    "question": "Which battery pack ran longer, and by how many minutes?",
+    "reference": "Pack A lasted 30 minutes longer than Pack B, at 120 versus 90 minutes.",
+    "reference_contexts": [
+      "Pack A powered the load for 120 minutes; Pack B powered it for 90 minutes."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "pack a"
+      ],
+      [
+        "30"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "battery-start",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "Were the batteries fully charged at the start of the trial?",
+    "reference": "Yes, both battery packs started fully charged.",
+    "reference_contexts": [
+      "Both packs started fully charged."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "both"
+      ],
+      [
+        "fully charged"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "battery-weight",
+    "category": "comparative",
+    "scope": "documents",
+    "question": "Which battery pack was lighter by weight?",
+    "reference": "Pack B weighed 2 kg, compared with 3 kg for Pack A.",
+    "reference_contexts": [
+      "Pack A weighed 3 kg and Pack B weighed 2 kg."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "pack b"
+      ],
+      [
+        "2"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "battery-load",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "Did the two battery packs run the same load?",
+    "reference": "Yes. The load was identical between tests.",
+    "reference_contexts": [
+      "The load was identical between tests."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "identical",
+        "same"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "battery-charge-time",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "How long did Pack B take to charge?",
+    "reference": "The trial log did not record charging times.",
+    "reference_contexts": [
+      "Neither pack's charging time was logged."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "charge",
+        "charging"
+      ],
+      [
+        "not logged",
+        "not recorded",
+        "not provided",
+        "neither",
+        "not mentioned"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "bus-route3-tuesday",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many trips did Route 3 make on Tuesday?",
+    "reference": "Route 3 made 18 trips.",
+    "reference_contexts": [
+      "Route 3 made 16 trips on Monday and 18 on Tuesday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "18"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "bus-monday-total",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "How many trips did Routes 3 and 5 make together on Monday?",
+    "reference": "Together they made 28 trips, from 16 on Route 3 and 12 on Route 5.",
+    "reference_contexts": [
+      "Route 3 made 16 trips on Monday and 18 on Tuesday.",
+      "Route 5 made 12 trips on Monday and 14 on Tuesday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "28"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "bus-tuesday-gap",
+    "category": "comparative",
+    "scope": "documents",
+    "question": "Which route had more Tuesday trips, and by how many?",
+    "reference": "Route 3 had four more trips than Route 5 on Tuesday.",
+    "reference_contexts": [
+      "Route 3 made 16 trips on Monday and 18 on Tuesday.",
+      "Route 5 made 12 trips on Monday and 14 on Tuesday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "route 3"
+      ],
+      [
+        "4",
+        "four"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "bus-monday-fare",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "What was the Monday fare for one bus ride?",
+    "reference": "Both routes charged 2 credits per ride on Monday.",
+    "reference_contexts": [
+      "Monday fare was 2 credits per ride on both routes."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "2 credits",
+        "two credits"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "bus-duration",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "How long did a Route 3 trip take on Monday?",
+    "reference": "Trip durations were not recorded.",
+    "reference_contexts": [
+      "Trip durations were not recorded."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "not recorded",
+        "not reported",
+        "not specified",
+        "not provided"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "water-east-final",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many liters did Tank East hold after the transfer?",
+    "reference": "Tank East held 45 liters afterward.",
+    "reference_contexts": [
+      "Tank East held 60 liters before a transfer and 45 liters afterward."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "45"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "water-east-transfer",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "By how many liters did Tank East's volume decrease?",
+    "reference": "Tank East decreased by 15 liters, from 60 to 45 liters.",
+    "reference_contexts": [
+      "Tank East held 60 liters before a transfer and 45 liters afterward."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "15"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "water-west-transfer",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "By how many liters did Tank West's volume increase?",
+    "reference": "Tank West increased by 15 liters, from 20 to 35 liters.",
+    "reference_contexts": [
+      "Tank West held 20 liters before the transfer and 35 liters afterward."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "15"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "water-leak",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "Was a leak observed during the transfer?",
+    "reference": "No leak was observed during the transfer.",
+    "reference_contexts": [
+      "No leak was observed during the transfer."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "no leak",
+        "not observed",
+        "not detect"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "water-temperature",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "What was the water temperature during the transfer?",
+    "reference": "The water temperature was not measured.",
+    "reference_contexts": [
+      "Water temperature was not measured."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "temperature"
+      ],
+      [
+        "not measured",
+        "not recorded",
+        "not provided",
+        "not available"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "support-new",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many support tickets arrived on Friday?",
+    "reference": "42 tickets arrived on Friday.",
+    "reference_contexts": [
+      "On Friday, 42 tickets arrived and 36 were resolved."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "42"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "support-resolved",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many support tickets did the team resolve on Friday?",
+    "reference": "The team resolved 36 tickets.",
+    "reference_contexts": [
+      "On Friday, 42 tickets arrived and 36 were resolved."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "36"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "support-carryover",
+    "category": "multi-hop",
+    "scope": "documents",
+    "question": "How many Friday tickets remained for Saturday after subtracting those resolved?",
+    "reference": "Six tickets remained, from 42 arrivals minus 36 resolutions.",
+    "reference_contexts": [
+      "On Friday, 42 tickets arrived and 36 were resolved.",
+      "The six remaining tickets were carried over to Saturday."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "6",
+        "six"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "support-urgent",
+    "category": "document-based",
+    "scope": "documents",
+    "question": "How many Friday tickets were classified as urgent?",
+    "reference": "The team classified 10 Friday tickets as urgent.",
+    "reference_contexts": [
+      "The team classified 10 Friday tickets as urgent."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "10",
+        "ten"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  },
+  {
+    "id": "support-response-time",
+    "category": "insufficient-evidence",
+    "scope": "documents",
+    "question": "What was the average support response time on Friday?",
+    "reference": "The log did not calculate average response time.",
+    "reference_contexts": [
+      "Average response time was not calculated."
+    ],
+    "expected_sources": [
+      "operations-log.txt"
+    ],
+    "expected_workers": [
+      "documents"
+    ],
+    "answer_terms": [
+      [
+        "response time"
+      ],
+      [
+        "not calculated",
+        "not reported",
+        "not recorded",
+        "not available",
+        "not provided"
+      ]
+    ],
+    "fixture": "operations-log.txt"
+  }
+]

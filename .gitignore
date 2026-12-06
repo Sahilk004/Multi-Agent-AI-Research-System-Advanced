@@ -21,3 +21,6 @@ __pycache__/
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# Local document vectors and passage text
+.rag-store/

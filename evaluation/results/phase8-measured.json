@@ -1,0 +1,535 @@
+{
+  "created_at": "2026-12-06T05:16:49.556492+00:00",
+  "rows": [
+    {
+      "case_id": "bool-subclass",
+      "category": "factual",
+      "scope": "web",
+      "system": "baseline",
+      "task_success": true,
+      "citation_accuracy": 1.0,
+      "citation_coverage": 0.0,
+      "expected_source_hit": false,
+      "expected_workers_used": true,
+      "pipeline_quality_passed": null,
+      "faithfulness": 0.3548387096774194,
+      "answer_relevancy": 0.6664820012446436,
+      "context_precision": 0.99999999995,
+      "context_recall": 1.0,
+      "latency_seconds": 15.564657501000056,
+      "chat_tokens": 4481,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": {
+        "gpt-4o-mini-2024-07-18": {
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          },
+          "input_tokens": 3133,
+          "output_tokens": 1348,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "total_tokens": 4481
+        }
+      },
+      "notes": [],
+      "status": "ok"
+    },
+    {
+      "case_id": "bool-subclass",
+      "category": "factual",
+      "scope": "web",
+      "system": "supervised",
+      "task_success": true,
+      "citation_accuracy": 1.0,
+      "citation_coverage": 0.4,
+      "expected_source_hit": false,
+      "expected_workers_used": true,
+      "pipeline_quality_passed": false,
+      "faithfulness": 0.5882352941176471,
+      "answer_relevancy": 0.8528663692872763,
+      "context_precision": 0.699999999965,
+      "context_recall": 1.0,
+      "latency_seconds": 16.57022380699982,
+      "chat_tokens": 7083,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": {
+        "gpt-4o-mini-2024-07-18": {
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          },
+          "input_tokens": 5955,
+          "output_tokens": 1128,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "total_tokens": 7083
+        }
+      },
+      "notes": [],
+      "status": "ok"
+    },
+    {
+      "case_id": "zip-strict",
+      "category": "comparative",
+      "scope": "web",
+      "system": "baseline",
+      "task_success": true,
+      "citation_accuracy": 1.0,
+      "citation_coverage": 0.0,
+      "expected_source_hit": false,
+      "expected_workers_used": true,
+      "pipeline_quality_passed": null,
+      "faithfulness": 0.9333333333333333,
+      "answer_relevancy": 0.6764172538956603,
+      "context_precision": 0.99999999995,
+      "context_recall": 1.0,
+      "latency_seconds": 31.684249265999824,
+      "chat_tokens": 7890,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": {
+        "gpt-4o-mini-2024-07-18": {
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          },
+          "input_tokens": 5770,
+          "output_tokens": 2120,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "total_tokens": 7890
+        }
+      },
+      "notes": [],
+      "status": "ok"
+    },
+    {
+      "case_id": "zip-strict",
+      "category": "comparative",
+      "scope": "web",
+      "system": "supervised",
+      "task_success": true,
+      "citation_accuracy": 1.0,
+      "citation_coverage": 0.3125,
+      "expected_source_hit": false,
+      "expected_workers_used": true,
+      "pipeline_quality_passed": false,
+      "faithfulness": 0.9,
+      "answer_relevancy": 0.8700437328523302,
+      "context_precision": 0.9166666666361111,
+      "context_recall": 1.0,
+      "latency_seconds": 21.195894652000334,
+      "chat_tokens": 8163,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": {
+        "gpt-4o-mini-2024-07-18": {
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          },
+          "input_tokens": 6894,
+          "output_tokens": 1269,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "total_tokens": 8163
+        }
+      },
+      "notes": [],
+      "status": "ok"
+    },
+    {
+      "case_id": "fixture-panel-output",
+      "category": "document-based",
+      "scope": "documents",
+      "system": "baseline",
+      "task_success": null,
+      "citation_accuracy": null,
+      "citation_coverage": null,
+      "expected_source_hit": null,
+      "expected_workers_used": null,
+      "pipeline_quality_passed": null,
+      "faithfulness": null,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": null,
+      "latency_seconds": null,
+      "chat_tokens": null,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": null,
+      "notes": [
+        "The original pipeline has no document ingestion or retrieval."
+      ],
+      "status": "unsupported"
+    },
+    {
+      "case_id": "fixture-panel-output",
+      "category": "document-based",
+      "scope": "documents",
+      "system": "supervised",
+      "task_success": true,
+      "citation_accuracy": 1.0,
+      "citation_coverage": 0.2222222222222222,
+      "expected_source_hit": true,
+      "expected_workers_used": true,
+      "pipeline_quality_passed": false,
+      "faithfulness": 0.6923076923076923,
+      "answer_relevancy": 0.823168720145255,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "latency_seconds": 11.69223610500012,
+      "chat_tokens": 3319,
+      "estimated_chat_cost_usd": null,
+      "usage_by_model": {
+        "gpt-4o-mini-2024-07-18": {
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          },
+          "input_tokens": 2560,
+          "output_tokens": 759,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "total_tokens": 3319
+        }
+      },
+      "notes": [],
+      "status": "ok"
+    }
+  ],
+  "by_scope": {
+    "documents": {
+      "baseline": {
+        "ok": 0,
+        "error": 0,
+        "unsupported": 1,
+        "metrics": {
+          "task_success": {
+            "mean": null,
+            "count": 0
+          },
+          "citation_accuracy": {
+            "mean": null,
+            "count": 0
+          },
+          "citation_coverage": {
+            "mean": null,
+            "count": 0
+          },
+          "expected_source_hit": {
+            "mean": null,
+            "count": 0
+          },
+          "expected_workers_used": {
+            "mean": null,
+            "count": 0
+          },
+          "pipeline_quality_passed": {
+            "mean": null,
+            "count": 0
+          },
+          "faithfulness": {
+            "mean": null,
+            "count": 0
+          },
+          "answer_relevancy": {
+            "mean": null,
+            "count": 0
+          },
+          "context_precision": {
+            "mean": null,
+            "count": 0
+          },
+          "context_recall": {
+            "mean": null,
+            "count": 0
+          },
+          "latency_seconds": {
+            "mean": null,
+            "count": 0
+          },
+          "chat_tokens": {
+            "mean": null,
+            "count": 0
+          },
+          "estimated_chat_cost_usd": {
+            "mean": null,
+            "count": 0
+          }
+        }
+      },
+      "supervised": {
+        "ok": 1,
+        "error": 0,
+        "unsupported": 0,
+        "metrics": {
+          "task_success": {
+            "mean": 1,
+            "count": 1
+          },
+          "citation_accuracy": {
+            "mean": 1.0,
+            "count": 1
+          },
+          "citation_coverage": {
+            "mean": 0.2222222222222222,
+            "count": 1
+          },
+          "expected_source_hit": {
+            "mean": 1,
+            "count": 1
+          },
+          "expected_workers_used": {
+            "mean": 1,
+            "count": 1
+          },
+          "pipeline_quality_passed": {
+            "mean": 0,
+            "count": 1
+          },
+          "faithfulness": {
+            "mean": 0.6923076923076923,
+            "count": 1
+          },
+          "answer_relevancy": {
+            "mean": 0.823168720145255,
+            "count": 1
+          },
+          "context_precision": {
+            "mean": 0.9999999999,
+            "count": 1
+          },
+          "context_recall": {
+            "mean": 1.0,
+            "count": 1
+          },
+          "latency_seconds": {
+            "mean": 11.69223610500012,
+            "count": 1
+          },
+          "chat_tokens": {
+            "mean": 3319,
+            "count": 1
+          },
+          "estimated_chat_cost_usd": {
+            "mean": null,
+            "count": 0
+          }
+        }
+      }
+    },
+    "web": {
+      "baseline": {
+        "ok": 2,
+        "error": 0,
+        "unsupported": 0,
+        "metrics": {
+          "task_success": {
+            "mean": 1,
+            "count": 2
+          },
+          "citation_accuracy": {
+            "mean": 1.0,
+            "count": 2
+          },
+          "citation_coverage": {
+            "mean": 0.0,
+            "count": 2
+          },
+          "expected_source_hit": {
+            "mean": 0,
+            "count": 2
+          },
+          "expected_workers_used": {
+            "mean": 1,
+            "count": 2
+          },
+          "pipeline_quality_passed": {
+            "mean": null,
+            "count": 0
+          },
+          "faithfulness": {
+            "mean": 0.6440860215053763,
+            "count": 2
+          },
+          "answer_relevancy": {
+            "mean": 0.671449627570152,
+            "count": 2
+          },
+          "context_precision": {
+            "mean": 0.99999999995,
+            "count": 2
+          },
+          "context_recall": {
+            "mean": 1.0,
+            "count": 2
+          },
+          "latency_seconds": {
+            "mean": 23.62445338349994,
+            "count": 2
+          },
+          "chat_tokens": {
+            "mean": 6185.5,
+            "count": 2
+          },
+          "estimated_chat_cost_usd": {
+            "mean": null,
+            "count": 0
+          }
+        }
+      },
+      "supervised": {
+        "ok": 2,
+        "error": 0,
+        "unsupported": 0,
+        "metrics": {
+          "task_success": {
+            "mean": 1,
+            "count": 2
+          },
+          "citation_accuracy": {
+            "mean": 1.0,
+            "count": 2
+          },
+          "citation_coverage": {
+            "mean": 0.35625,
+            "count": 2
+          },
+          "expected_source_hit": {
+            "mean": 0,
+            "count": 2
+          },
+          "expected_workers_used": {
+            "mean": 1,
+            "count": 2
+          },
+          "pipeline_quality_passed": {
+            "mean": 0,
+            "count": 2
+          },
+          "faithfulness": {
+            "mean": 0.7441176470588236,
+            "count": 2
+          },
+          "answer_relevancy": {
+            "mean": 0.8614550510698032,
+            "count": 2
+          },
+          "context_precision": {
+            "mean": 0.8083333333005556,
+            "count": 2
+          },
+          "context_recall": {
+            "mean": 1.0,
+            "count": 2
+          },
+          "latency_seconds": {
+            "mean": 18.883059229500077,
+            "count": 2
+          },
+          "chat_tokens": {
+            "mean": 7623,
+            "count": 2
+          },
+          "estimated_chat_cost_usd": {
+            "mean": null,
+            "count": 0
+          }
+        }
+      }
+    }
+  },
+  "paired_web": {
+    "task_success": {
+      "count": 2,
+      "baseline": 1,
+      "supervised": 1
+    },
+    "citation_accuracy": {
+      "count": 2,
+      "baseline": 1.0,
+      "supervised": 1.0
+    },
+    "citation_coverage": {
+      "count": 2,
+      "baseline": 0.0,
+      "supervised": 0.35625
+    },
+    "expected_source_hit": {
+      "count": 2,
+      "baseline": 0,
+      "supervised": 0
+    },
+    "expected_workers_used": {
+      "count": 2,
+      "baseline": 1,
+      "supervised": 1
+    },
+    "pipeline_quality_passed": {
+      "count": 0,
+      "baseline": null,
+      "supervised": null
+    },
+    "faithfulness": {
+      "count": 2,
+      "baseline": 0.6440860215053763,
+      "supervised": 0.7441176470588236
+    },
+    "answer_relevancy": {
+      "count": 2,
+      "baseline": 0.671449627570152,
+      "supervised": 0.8614550510698032
+    },
+    "context_precision": {
+      "count": 2,
+      "baseline": 0.99999999995,
+      "supervised": 0.8083333333005556
+    },
+    "context_recall": {
+      "count": 2,
+      "baseline": 1.0,
+      "supervised": 1.0
+    },
+    "latency_seconds": {
+      "count": 2,
+      "baseline": 23.62445338349994,
+      "supervised": 18.883059229500077
+    },
+    "chat_tokens": {
+      "count": 2,
+      "baseline": 6185.5,
+      "supervised": 7623
+    },
+    "estimated_chat_cost_usd": {
+      "count": 0,
+      "baseline": null,
+      "supervised": null
+    }
+  },
+  "settings": {
+    "suite": "starter",
+    "document_retrieval": "Keyword",
+    "max_concurrency": 3,
+    "quality_threshold": 8.0,
+    "pricing_usd_per_million": null,
+    "case_ids": [
+      "bool-subclass",
+      "zip-strict",
+      "fixture-panel-output"
+    ],
+    "judge_model": "gpt-4o-mini",
+    "max_rounds": 1,
+    "max_revisions": 0,
+    "supervised_model": "gpt-4o-mini",
+    "usage_scope": "Reported research chat usage. Excludes search-provider charges and RAGAS judge calls."
+  }
+}
